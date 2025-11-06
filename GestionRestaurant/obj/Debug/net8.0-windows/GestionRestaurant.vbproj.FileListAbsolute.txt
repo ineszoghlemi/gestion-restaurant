@@ -1,0 +1,16 @@
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\bin\Debug\net8.0-windows\GestionRestaurant.exe
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\bin\Debug\net8.0-windows\GestionRestaurant.deps.json
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\bin\Debug\net8.0-windows\GestionRestaurant.runtimeconfig.json
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\bin\Debug\net8.0-windows\GestionRestaurant.dll
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\bin\Debug\net8.0-windows\GestionRestaurant.pdb
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\obj\Debug\net8.0-windows\GestionRestaurant.vbproj.GenerateResource.cache
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\obj\Debug\net8.0-windows\GestionRestaurant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\obj\Debug\net8.0-windows\GestionRestaurant.AssemblyInfoInputs.cache
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\obj\Debug\net8.0-windows\GestionRestaurant.AssemblyInfo.vb
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\obj\Debug\net8.0-windows\GestionRestaurant.vbproj.CoreCompileInputs.cache
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\obj\Debug\net8.0-windows\GestionRestaurant.dll
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\obj\Debug\net8.0-windows\refint\GestionRestaurant.dll
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\obj\Debug\net8.0-windows\GestionRestaurant.pdb
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\obj\Debug\net8.0-windows\GestionRestaurant.genruntimeconfig.cache
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\obj\Debug\net8.0-windows\ref\GestionRestaurant.dll
+C:\Users\asus\Desktop\prog eve\gestion restaurant\GestionRestaurant\obj\Debug\net8.0-windows\GestionRestaurant.frmCommande.resources
